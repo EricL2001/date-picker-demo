@@ -1,15 +1,17 @@
-﻿# Zoomable Date Picker Demo
+# Gig Planning Kanban Board
 
-A Next.js demo of a React date picker with **year → month → day** zoom levels.
+A desktop-first Next.js app for planning live shows with a polished kanban board experience.
 
 ## Features
 
-- **Header click** zooms out: day → month → year
-- **Cell click** zooms in, or selects a day
-- **Prev / next** arrows step by month, year, or decade
-- Single-date selection (controlled or uncontrolled)
-- Optional `minDate` / `maxDate`
-- Today and selected highlighting
+- Four columns labeled Column 1-4
+- Drag-and-drop task cards between columns
+- Inline editing for band and venue details
+- Editable subtasks with checkboxes and strike-through styling
+- Date-based sorting and priority badges
+- Light/dark theme toggle with a warm amber visual system
+- Local persistence with `localStorage`
+- Seeded example tasks so the board is visible immediately
 
 ## Run
 
@@ -20,17 +22,11 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-## Component
+## Tech stack
 
-```tsx
-import { DatePicker } from "@/components/date-picker";
-
-<DatePicker
-  value={date}
-  onChange={setDate}
-  minDate={min}
-  maxDate={max}
-/>
-```
-
-Source: `src/components/date-picker/`.
+- Next.js 16 for the app framework and routing
+- React 19 for UI components and state management
+- TypeScript for type safety
+- Tailwind CSS 4 for styling
+- ESLint with `eslint-config-next` for linting
+- Local browser storage via `localStorage` for persistence
